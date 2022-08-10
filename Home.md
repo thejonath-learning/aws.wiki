@@ -1,1 +1,1 @@
-Welcome to the interview-prep wiki!
+Welcome to the AWS wiki!
